@@ -1,0 +1,12 @@
+{
+  "name": "car-rental-management-system-backend",
+  "version": "1.0.0",
+  "description": "Backend for Car Rental Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1"
+  }
+}
